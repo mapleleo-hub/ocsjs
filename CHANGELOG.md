@@ -1,5 +1,25 @@
 # Changelog
 
+## [5.8.0](https://github.com/ocsjs/ocsjs/compare/5.7.1...5.8.0) (2026-12-01)
+
+
+### ✨ 新功能
+
+* 增加搜题日志显示开关 ([4f3a188](https://github.com/ocsjs/ocsjs/commit/4f3a1888720baed950eeb4fd945697cfc5403eb2))
+
+
+### 🐛 问题修复
+
+* **yuketang:** /$$el 迁移为 easy-us 1.1.8 的 $qs/$qsa（参数顺序同步交换），修复合并后构建失败 ([e99dd89](https://github.com/ocsjs/ocsjs/commit/e99dd896a53edd68bd386e380968fedc6cc08501))
+* **yuketang:** 兼容新版雨课堂作业提交按钮 div.rain-btn ([7cc7790](https://github.com/ocsjs/ocsjs/commit/7cc77908f301fccd26a7a5cdfd52721a6241aaaa))
+* **yuketang:** 播放普通视频前应用所选倍速 ([f219909](https://github.com/ocsjs/ocsjs/commit/f2199096ca4ef385080721c3175a9b7d97660ca4))
+
+
+### ⚡ 优化改进
+
+* 批量优化元素查找API ([5cfefd2](https://github.com/ocsjs/ocsjs/commit/5cfefd2733c5815fcde7c11c7c4fcc771877366c))
+* 更新贡献文档 ([84a8dfa](https://github.com/ocsjs/ocsjs/commit/84a8dfa87c2dfab734ec376069472b6b1a60daf8))
+
 ## [5.7.1](https://github.com/ocsjs/ocsjs/compare/5.7.0...5.7.1) (2026-12-01)
 
 
